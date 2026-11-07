@@ -31,7 +31,7 @@
             inherit version;
             src = codegraph-src;
 
-            npmDepsHash = "sha256-J8viY38M/loCoJmpxEOIApN6cpf6sU2aa80knVNRSvI=";
+            npmDepsHash = "sha256-BN7xSmiArFOehJyfJs1pldkzQw+PXJJv32edszxbSoA=";
 
             nodejs = nodejs;
 
